@@ -1,0 +1,19 @@
+{
+  "LogisticRegression_OOF_AUC": 0.81626,
+  "ExtraTrees_OOF_AUC": 0.81078,
+  "HistGB_Depth31_OOF_AUC": 0.81363,
+  "HistGB_Depth63_OOF_AUC": 0.81277,
+  "Ensemble_Blend_OOF_AUC": 0.81665,
+  "Ensemble_PR_AUC": 0.50564,
+  "Ensemble_LogLoss": 0.32426,
+  "Ensemble_BrierScore": 0.09765,
+  "Optimal_Decision_Threshold": 0.2267,
+  "Optimal_F1_Score": 0.4866,
+  "Precision_at_Opt_Threshold": 0.4203,
+  "Recall_at_Opt_Threshold": 0.5777,
+  "Num_Original_Features": 28,
+  "Num_Total_Features_After_FE": 50,
+  "Train_Rows": 30000,
+  "Test_Rows": 6000,
+  "Default_Positive_Rate": 0.14713
+}
